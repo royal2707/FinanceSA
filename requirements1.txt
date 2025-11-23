@@ -1,0 +1,15 @@
+ yfinance
+pandas
+numpy
+scikit-learn
+xgboost
+transformers
+sentence-transformers
+GoogleNews
+newspaper3k
+beautifulsoup4
+lxml
+matplotlib
+seaborn
+joblib
+
